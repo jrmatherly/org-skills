@@ -1,0 +1,76 @@
+{
+  "skills": {
+    "internal-comms": {
+      "repo": "anthropics/skills",
+      "commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+      "path": "skills/internal-comms",
+      "license": "Apache-2.0",
+      "license_file": null,
+      "autoinvoke": false,
+      "changes": "None. Copied unchanged, including its own LICENSE.txt."
+    },
+    "unslop": {
+      "repo": "jrmatherly/skills",
+      "commit": "8cca3c3a649f64170bddb0f0a242d613a9582c92",
+      "path": "plugins/jstack/skills/unslop",
+      "license": "MIT",
+      "license_file": "plugins/jstack/LICENSE",
+      "autoinvoke": true,
+      "changes": "SKILL.md frontmatter gains two lines: metadata with opencode/autoinvoke: true. LICENSE copied from plugins/jstack/LICENSE."
+    },
+    "technical-writing": {
+      "repo": "jrmatherly/skills",
+      "commit": "8cca3c3a649f64170bddb0f0a242d613a9582c92",
+      "path": "plugins/jstack/skills/technical-writing",
+      "license": "MIT",
+      "license_file": "plugins/jstack/LICENSE",
+      "autoinvoke": true,
+      "changes": "SKILL.md frontmatter gains two lines: metadata with opencode/autoinvoke: true. LICENSE copied from plugins/jstack/LICENSE."
+    },
+    "tdd": {
+      "repo": "jrmatherly/skills",
+      "commit": "8cca3c3a649f64170bddb0f0a242d613a9582c92",
+      "path": "plugins/jstack/skills/tdd",
+      "license": "MIT",
+      "license_file": "plugins/jstack/LICENSE",
+      "autoinvoke": true,
+      "changes": "SKILL.md frontmatter gains two lines: metadata with opencode/autoinvoke: true. LICENSE copied from plugins/jstack/LICENSE."
+    },
+    "typescript-best-practices": {
+      "repo": "jrmatherly/skills",
+      "commit": "8cca3c3a649f64170bddb0f0a242d613a9582c92",
+      "path": "plugins/jstack/skills/typescript-best-practices",
+      "license": "MIT",
+      "license_file": "plugins/jstack/LICENSE",
+      "autoinvoke": true,
+      "changes": "SKILL.md frontmatter gains two lines: metadata with opencode/autoinvoke: true. LICENSE copied from plugins/jstack/LICENSE."
+    },
+    "principle-type-system-discipline": {
+      "repo": "jrmatherly/skills",
+      "commit": "8cca3c3a649f64170bddb0f0a242d613a9582c92",
+      "path": "plugins/jstack/skills/principle-type-system-discipline",
+      "license": "MIT",
+      "license_file": "plugins/jstack/LICENSE",
+      "autoinvoke": true,
+      "changes": "SKILL.md frontmatter gains two lines: metadata with opencode/autoinvoke: true. LICENSE copied from plugins/jstack/LICENSE."
+    },
+    "coding-standards": {
+      "repo": "jrmatherly/skills",
+      "commit": "8cca3c3a649f64170bddb0f0a242d613a9582c92",
+      "path": "skills/coding-standards",
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "autoinvoke": false,
+      "changes": "None to the skill. LICENSE copied from the repo root."
+    },
+    "supabase-postgres-best-practices": {
+      "repo": "supabase/agent-skills",
+      "commit": "c9be0e931b7930f7d02126d04774d904c381e7d7",
+      "path": "skills/supabase-postgres-best-practices",
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "autoinvoke": false,
+      "changes": "None to the skill. LICENSE copied from the repo root."
+    }
+  }
+}
